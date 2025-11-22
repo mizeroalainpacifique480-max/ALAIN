@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mizero Alain Pacifique | Technician Portfolio</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Oswald:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Roboto"', 'sans-serif'],
+                        header: ['"Oswald"', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: {
+                            DEFAULT: '#0ea5e9', // Sky 500
+                            dark: '#0284c7',    // Sky 600
+                        },
+                        secondary: {
+                            DEFAULT: '#334155', // Slate 700
+                            dark: '#0f172a',    // Slate 900
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .timeline-line::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: #e2e8f0;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-sm border-b border-slate-200 shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <a href="#" class="text-2xl font-header font-bold text-secondary-dark tracking-tight">MIZERO<span class="text-primary">.</span></a>
+                
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-8 text-sm font-medium uppercase tracking-wide text-slate-600">
+                    <a href="#about" class="hover:text-primary transition-colors">About</a>
+                    <a href="#experience" class="hover:text-primary transition-colors">Experience</a>
+                    <a href="#skills" class="hover:text-primary transition-colors">Skills</a>
+                    <a href="#contact" class="hover:text-primary transition-colors">Contact</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="menu-btn" class="md:hidden text-2xl text-secondary-dark focus:outline-none">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-100">
+            <div class="px-4 pt-2 pb-4 space-y-2">
+                <a href="#about" class="block px-3 py-2 text-base font-medium text-slate-600 hover:text-primary hover:bg-slate-50 rounded-md">About</a>
+                <a href="#experience" class="block px-3 py-2 text-base font-medium text-slate-600 hover:text-primary hover:bg-slate-50 rounded-md">Experience</a>
+                <a href="#skills" class="block px-3 py-2 text-base font-medium text-slate-600 hover:text-primary hover:bg-slate-50 rounded-md">Skills</a>
+                <a href="#contact" class="block px-3 py-2 text-base font-medium text-slate-600 hover:text-primary hover:bg-slate-50 rounded-md">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 bg-secondary-dark text-white overflow-hidden">
+        <!-- Abstract Background overlay -->
+        <div class="absolute inset-0 opacity-10 bg-[url('https://www.transparenttextures.com/patterns/blueprint.png')]"></div>
+        
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6">
+                    <div class="inline-block px-3 py-1 bg-primary/20 text-primary border border-primary/30 rounded-full text-sm font-semibold tracking-wide uppercase">
+                        Available for Hire
+                    </div>
+                    <h1 class="text-5xl lg:text-6xl font-header font-bold leading-tight">
+                        Mizero Alain <br>
+                        <span class="text-primary">Pacifique</span>
+                    </h1>
+                    <p class="text-xl text-slate-300 max-w-lg leading-relaxed">
+                        Highly motivated Plumbing and Masonry Technician with over 6 years of practical experience in construction, maintenance, and safety systems.
+                    </p>
+                    <div class="flex flex-wrap gap-4 pt-4">
+                        <a href="#contact" class="px-8 py-3 bg-primary hover:bg-primary-dark text-white font-semibold rounded-md transition-colors shadow-lg shadow-primary/25">
+                            Get in Touch
+                        </a>
+                        <a href="#experience" class="px-8 py-3 bg-transparent border border-slate-600 hover:border-white text-white font-semibold rounded-md transition-colors">
+                            View Experience
+                        </a>
+                    </div>
+                </div>
+                <!-- Decorative Image/Element -->
+                <div class="relative hidden lg:block">
+                   <div class="absolute inset-0 bg-gradient-to-tr from-primary to-purple-500 rounded-2xl rotate-3 opacity-20"></div>
+                   <!-- 
+                        STEP 1: This code looks for your file "PXL_20230601_071952909.PORTRAIT.jpg"
+                        STEP 2: If it can't find it (like in this preview), it shows the text box.
+                        STEP 3: When you download this and save it next to your photo, it will show the photo!
+                   -->
+                   <img 
+                        src="PXL_20230601_071952909.PORTRAIT.jpg" 
+                        onerror="this.onerror=null; this.src='https://placehold.co/600x800/1e293b/FFF?text=YOUR+PHOTO+WILL+APPEAR\nHERE+WHEN+DOWNLOADED&font=oswald'"
+                        alt="Mizero Alain Pacifique" 
+                        class="relative rounded-2xl shadow-2xl border border-slate-700 object-cover h-[600px] w-full object-top"
+                    >
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About / Summary Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                <!-- About Image -->
+                <div class="relative">
+                    <div class="absolute -inset-4 bg-slate-100 rounded-xl -z-10 transform -rotate-3"></div>
+                    <!-- Grey Suit Photo -->
+                    <img 
+                        src="PXL_20240817_180514259.jpg" 
+                        onerror="this.onerror=null; this.src='https://placehold.co/600x600/1e293b/FFF?text=YOUR+SUIT+PHOTO\nWILL+LOAD+HERE&font=oswald'"
+                        alt="Professional Portrait" 
+                        class="rounded-xl shadow-lg w-full object-cover h-[500px]"
+                    >
+                </div>
+
+                <!-- About Text -->
+                <div>
+                    <h2 class="text-3xl font-header font-bold text-secondary-dark mb-6">Professional Summary</h2>
+                    <p class="text-lg text-slate-600 leading-relaxed mb-8">
+                        I am a Plumbing and Masonry Technician skilled in diagnosing technical issues and ensuring work meets code and quality standards. 
+                        My expertise covers <span class="font-semibold text-secondary-dark">plumbing installation and maintenance, bricklaying, wall plastering, pavement construction, and tile work</span>. 
+                        I am also experienced in installing and repairing <span class="font-semibold text-secondary-dark">firefighting pipes and systems</span>, with strong knowledge of occupational health and safety practices.
+                    </p>
+                    
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="p-4 bg-slate-50 rounded-lg border border-slate-100 flex items-center space-x-3">
+                            <i class="fas fa-faucet text-2xl text-primary"></i>
+                            <h3 class="font-bold text-secondary-dark">Plumbing</h3>
+                        </div>
+                        <div class="p-4 bg-slate-50 rounded-lg border border-slate-100 flex items-center space-x-3">
+                            <i class="fas fa-trowel-bricks text-2xl text-primary"></i>
+                            <h3 class="font-bold text-secondary-dark">Masonry</h3>
+                        </div>
+                        <div class="p-4 bg-slate-50 rounded-lg border border-slate-100 flex items-center space-x-3">
+                            <i class="fas fa-fire-extinguisher text-2xl text-primary"></i>
+                            <h3 class="font-bold text-secondary-dark">Fire Safety</h3>
+                        </div>
+                        <div class="p-4 bg-slate-50 rounded-lg border border-slate-100 flex items-center space-x-3">
+                            <i class="fas fa-hard-hat text-2xl text-primary"></i>
+                            <h3 class="font-bold text-secondary-dark">Safety (OSH)</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience & Education Grid -->
+    <section id="experience" class="py-20 bg-slate-50 border-t border-slate-200">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+                
+                <!-- Experience Column -->
+                <div>
+                    <h2 class="text-3xl font-header font-bold text-secondary-dark mb-10 flex items-center">
+                        <span class="w-2 h-8 bg-primary mr-4 rounded-full"></span>
+                        Work Experience
+                    </h2>
+                    <div class="relative pl-8 timeline-line space-y-12">
+                        
+                        <!-- Job 1 -->
+                        <div class="relative">
+                            <div class="absolute -left-[39px] top-1 w-6 h-6 bg-primary rounded-full border-4 border-slate-50"></div>
+                            <div class="bg-white p-6 rounded-lg shadow-sm border border-slate-200 hover:shadow-md transition-shadow">
+                                <span class="text-xs font-bold tracking-widest text-primary uppercase">Sep 2024 - Nov 2024</span>
+                                <h3 class="text-xl font-bold text-secondary-dark mt-1">Fire Fighting Technician</h3>
+                                <div class="text-sm text-slate-500 font-medium mb-4">DSPA Ltd &bull; Kakiru, Rwanda</div>
+                                <p class="text-slate-600 text-sm">Installation and maintenance of fire suppression systems.</p>
+                            </div>
+                        </div>
+
+                        <!-- Job 2 -->
+                        <div class="relative">
+                            <div class="absolute -left-[39px] top-1 w-6 h-6 bg-slate-300 rounded-full border-4 border-slate-50"></div>
+                            <div class="bg-white p-6 rounded-lg shadow-sm border border-slate-200 hover:shadow-md transition-shadow">
+                                <span class="text-xs font-bold tracking-widest text-slate-500 uppercase">Apr 2022 - Aug 2022</span>
+                                <h3 class="text-xl font-bold text-secondary-dark mt-1">Masonry Technician</h3>
+                                <div class="text-sm text-slate-500 font-medium mb-4">ABUCO Ltd &bull; Gahanga, Rwanda</div>
+                                <p class="text-slate-600 text-sm">Bricklaying, plastering, and structural masonry work.</p>
+                            </div>
+                        </div>
+
+                        <!-- Job 3 -->
+                        <div class="relative">
+                            <div class="absolute -left-[39px] top-1 w-6 h-6 bg-slate-300 rounded-full border-4 border-slate-50"></div>
+                            <div class="bg-white p-6 rounded-lg shadow-sm border border-slate-200 hover:shadow-md transition-shadow">
+                                <span class="text-xs font-bold tracking-widest text-slate-500 uppercase">Start: Apr 2021</span>
+                                <h3 class="text-xl font-bold text-secondary-dark mt-1">Plumbing Technician</h3>
+                                <div class="text-sm text-slate-500 font-medium mb-4">WASAC &bull; Musanze</div>
+                                <p class="text-slate-600 text-sm">Water utility maintenance and technical plumbing services.</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Education Column -->
+                <div>
+                    <h2 class="text-3xl font-header font-bold text-secondary-dark mb-10 flex items-center">
+                        <span class="w-2 h-8 bg-secondary-dark mr-4 rounded-full"></span>
+                        Education
+                    </h2>
+                    <div class="space-y-6">
+                        
+                        <div class="flex group">
+                            <div class="flex-shrink-0 mr-4">
+                                <div class="w-12 h-12 bg-slate-200 text-slate-600 rounded-full flex items-center justify-center group-hover:bg-primary group-hover:text-white transition-colors">
+                                    <i class="fas fa-graduation-cap text-lg"></i>
+                                </div>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-bold text-secondary-dark">Advanced Diploma in Water & Sanitation</h3>
+                                <div class="text-primary text-sm font-medium">RP Musanze College</div>
+                                <div class="text-slate-400 text-xs uppercase tracking-wide mb-1">2022 - 2025</div>
+                                <p class="text-slate-600 text-sm">Grade A - Specialized in water systems technology.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex group">
+                            <div class="flex-shrink-0 mr-4">
+                                <div class="w-12 h-12 bg-slate-200 text-slate-600 rounded-full flex items-center justify-center group-hover:bg-primary group-hover:text-white transition-colors">
+                                    <i class="fas fa-certificate text-lg"></i>
+                                </div>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-bold text-secondary-dark">Masonry (Advanced Level)</h3>
+                                <div class="text-primary text-sm font-medium">Exodus Centre TVET Nyagatare</div>
+                                <div class="text-slate-400 text-xs uppercase tracking-wide mb-1">2019 - 2021</div>
+                                <p class="text-slate-600 text-sm">Qualification Award: A2</p>
+                            </div>
+                        </div>
+
+                         <div class="flex group">
+                            <div class="flex-shrink-0 mr-4">
+                                <div class="w-12 h-12 bg-slate-200 text-slate-600 rounded-full flex items-center justify-center group-hover:bg-primary group-hover:text-white transition-colors">
+                                    <i class="fas fa-laptop-code text-lg"></i>
+                                </div>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-bold text-secondary-dark">Virtual Assistant Certificate</h3>
+                                <div class="text-primary text-sm font-medium">ALX Rwanda</div>
+                                <div class="text-slate-400 text-xs uppercase tracking-wide mb-1">2025</div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Certificates Badge Area -->
+                    <div class="mt-10 p-6 bg-white border border-slate-200 rounded-lg">
+                        <h4 class="text-sm font-bold text-slate-400 uppercase tracking-widest mb-4">Other Certifications</h4>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1 bg-slate-100 text-slate-600 text-xs font-semibold rounded">OSH Environment (La Plage Metaverse)</span>
+                            <span class="px-3 py-1 bg-slate-100 text-slate-600 text-xs font-semibold rounded">Pan African Movement Chapter</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 bg-secondary-dark text-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-header font-bold mb-12 text-center">Technical Proficiency</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Technical Software -->
+                <div class="bg-secondary/50 p-6 rounded-lg border border-slate-700">
+                    <h3 class="text-xl font-bold text-primary mb-4"><i class="fas fa-desktop mr-2"></i> Software</h3>
+                    <ul class="space-y-3">
+                        <li class="flex justify-between items-center">
+                            <span>AutoCAD Civil 3D</span>
+                            <div class="w-24 h-2 bg-slate-700 rounded-full overflow-hidden"><div class="h-full bg-primary w-[90%]"></div></div>
+                        </li>
+                        <li class="flex justify-between items-center">
+                            <span>ArchiCAD</span>
+                            <div class="w-24 h-2 bg-slate-700 rounded-full overflow-hidden"><div class="h-full bg-primary w-[85%]"></div></div>
+                        </li>
+                        <li class="flex justify-between items-center">
+                            <span>Microsoft Office</span>
+                            <div class="w-24 h-2 bg-slate-700 rounded-full overflow-hidden"><div class="h-full bg-primary w-[95%]"></div></div>
+                        </li>
+                         <li class="flex justify-between items-center">
+                            <span>Photoshop</span>
+                            <div class="w-24 h-2 bg-slate-700 rounded-full overflow-hidden"><div class="h-full bg-primary w-[75%]"></div></div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Languages -->
+                <div class="bg-secondary/50 p-6 rounded-lg border border-slate-700">
+                    <h3 class="text-xl font-bold text-primary mb-4"><i class="fas fa-language mr-2"></i> Languages</h3>
+                    <div class="space-y-4">
+                        <div>
+                            <div class="flex justify-between text-sm mb-1">
+                                <span>Kinyarwanda</span>
+                                <span class="text-slate-400">Native/Excellent</span>
+                            </div>
+                            <div class="w-full h-2 bg-slate-700 rounded-full"><div class="w-full h-full bg-green-500 rounded-full"></div></div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-sm mb-1">
+                                <span>English</span>
+                                <span class="text-slate-400">Excellent</span>
+                            </div>
+                            <div class="w-full h-2 bg-slate-700 rounded-full"><div class="w-[95%] h-full bg-green-500 rounded-full"></div></div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-sm mb-1">
+                                <span>French</span>
+                                <span class="text-slate-400">Basic</span>
+                            </div>
+                            <div class="w-full h-2 bg-slate-700 rounded-full"><div class="w-[30%] h-full bg-yellow-500 rounded-full"></div></div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-sm mb-1">
+                                <span>Kiswahili</span>
+                                <span class="text-slate-400">Basic</span>
+                            </div>
+                            <div class="w-full h-2 bg-slate-700 rounded-full"><div class="w-[30%] h-full bg-yellow-500 rounded-full"></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                 <!-- Soft Skills -->
+                 <div class="bg-secondary/50 p-6 rounded-lg border border-slate-700">
+                    <h3 class="text-xl font-bold text-primary mb-4"><i class="fas fa-users mr-2"></i> Soft Skills</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-slate-700 rounded-full text-sm border border-slate-600">Problem Solving</span>
+                        <span class="px-3 py-1 bg-slate-700 rounded-full text-sm border border-slate-600">Communication</span>
+                        <span class="px-3 py-1 bg-slate-700 rounded-full text-sm border border-slate-600">Teamwork</span>
+                        <span class="px-3 py-1 bg-slate-700 rounded-full text-sm border border-slate-600">Accountability</span>
+                        <span class="px-3 py-1 bg-slate-700 rounded-full text-sm border border-slate-600">Research</span>
+                        <span class="px-3 py-1 bg-slate-700 rounded-full text-sm border border-slate-600">Adaptability</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-slate-50 rounded-2xl shadow-lg border border-slate-100 overflow-hidden">
+                <div class="grid grid-cols-1 md:grid-cols-2">
+                    
+                    <div class="p-8 md:p-12 bg-primary text-white relative overflow-hidden">
+                        <!-- 3rd Photo (Black Shirt) added here -->
+                        <div class="flex items-center space-x-4 mb-6 relative z-10">
+                            <div class="w-16 h-16 rounded-full border-2 border-white/50 overflow-hidden flex-shrink-0">
+                                <img 
+                                    src="PXL_20230717_093931976.PORTRAIT_1.jpg" 
+                                    onerror="this.onerror=null; this.src='https://placehold.co/100x100/0f172a/FFF?text=PHOTO'"
+                                    class="w-full h-full object-cover"
+                                    alt="Mizero Avatar"
+                                >
+                            </div>
+                            <h2 class="text-3xl font-header font-bold">Contact Me</h2>
+                        </div>
+                        
+                        <p class="mb-8 text-sky-100 relative z-10">Ready to work on your next project. Reach out via phone or email.</p>
+                        
+                        <div class="space-y-6 relative z-10">
+                            <div class="flex items-start">
+                                <i class="fas fa-map-marker-alt mt-1 w-6"></i>
+                                <div>
+                                    <span class="block font-bold text-sm uppercase tracking-wider opacity-80">Address</span>
+                                    <span>Nyagatare-Rwimiyaga, Rwanda</span>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <i class="fas fa-phone-alt mt-1 w-6"></i>
+                                <div>
+                                    <span class="block font-bold text-sm uppercase tracking-wider opacity-80">Phone</span>
+                                    <a href="tel:0791004068" class="hover:text-sky-100">0791004068</a> / <a href="tel:0739724557" class="hover:text-sky-100">0739724557</a>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <i class="fas fa-envelope mt-1 w-6"></i>
+                                <div>
+                                    <span class="block font-bold text-sm uppercase tracking-wider opacity-80">Email</span>
+                                    <a href="mailto:mizeroalainpacifique480@gmail.com" class="hover:text-sky-100 break-all">mizeroalainpacifique480@gmail.com</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Background decoration -->
+                        <div class="absolute -bottom-10 -right-10 opacity-10 text-9xl text-white pointer-events-none">
+                            <i class="fas fa-paper-plane"></i>
+                        </div>
+                    </div>
+
+                    <div class="p-8 md:p-12 bg-white">
+                        <form class="space-y-4" onsubmit="event.preventDefault(); alert('Message sent (demo)!');">
+                            <div>
+                                <label class="block text-sm font-medium text-slate-700 mb-1">Your Name</label>
+                                <input type="text" class="w-full px-4 py-2 rounded-md border border-slate-300 focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-shadow" placeholder="John Smith">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-slate-700 mb-1">Email Address</label>
+                                <input type="email" class="w-full px-4 py-2 rounded-md border border-slate-300 focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-shadow" placeholder="john@example.com">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-slate-700 mb-1">Message</label>
+                                <textarea rows="4" class="w-full px-4 py-2 rounded-md border border-slate-300 focus:ring-2 focus:ring-primary focus:border-primary outline-none transition-shadow" placeholder="Details about the project..."></textarea>
+                            </div>
+                            <button type="submit" class="w-full bg-secondary-dark hover:bg-secondary text-white font-bold py-3 px-6 rounded-md transition-colors">
+                                Send Message
+                            </button>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-secondary-dark text-slate-400 py-8 text-center border-t border-slate-800">
+        <p>&copy; 2025 Mizero Alain Pacifique. All rights reserved.</p>
+        <div class="mt-2 text-sm">
+            <span class="mx-2">Plumbing</span> &bull; <span class="mx-2">Masonry</span> &bull; <span class="mx-2">Design</span>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Logic
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        let isMenuOpen = false;
+
+        menuBtn.addEventListener('click', () => {
+            isMenuOpen = !isMenuOpen;
+            if (isMenuOpen) {
+                mobileMenu.classList.remove('hidden');
+                menuBtn.innerHTML = '<i class="fas fa-times"></i>';
+            } else {
+                mobileMenu.classList.add('hidden');
+                menuBtn.innerHTML = '<i class="fas fa-bars"></i>';
+            }
+        });
+    </script>
+</body>
+</html>
